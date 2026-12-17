@@ -10,7 +10,7 @@ GUI ToDo list application with python.
 
 ## Table of Contents
 - About the Project
-- Image
+- ScreenShots
 - Environment
 - Directory
 - How to Build
