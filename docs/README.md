@@ -3,6 +3,7 @@
 <!-- Shields -->
 <p style="display: inline">
 	<img alt="Static Badge" src="https://img.shields.io/badge/python-blue">
+    <img alt="Static Badge" src="https://img.shields.io/badge/tkinter-green">
 </p>
 
 # To-Do List Application
@@ -13,7 +14,7 @@ GUI ToDo list application with python.
 - ScreenShots
 - Environment
 - Directory
-- How to Build
+- Installation
 - How to Use
 
 ## About the Project
@@ -32,14 +33,14 @@ A GUI ToDo list application that allows users to manage tasks and mark tasks as 
 ## Directory
 ```text
 .
-├── json_manager.py
-├── main_window.py
+├── docs
+│   └── README.md
 ├── main.py
-├── README.md
+├── main_window.py
 ├── sub_window.py
 ```
 
-## Installation (Linux/Mac)
+## Installation
 1.Install Python.
 
 2.Clone the repository to your local environment.
@@ -48,12 +49,12 @@ A GUI ToDo list application that allows users to manage tasks and mark tasks as 
 
 4.Build the program on your terminal with command below:
 ```bash
-    python -m compileall  main.py
+python -m compileall  main.py
 ```
 
 5.Run program with command below:
 ```bash
-    python main.py  
+python main.py  
 ```
 
 ## How to Use
